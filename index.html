@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prom Proposal 💖</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: 'Comic Sans MS', cursive;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            height: 100vh;
+            overflow: hidden;
+            color: white;
+        }
+
+        h1 {
+            margin-top: 100px;
+            font-size: 38px;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-top: 10px;
+        }
+
+        .buttons {
+            margin-top: 40px;
+            position: relative;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            margin: 10px;
+            transition: 0.3s;
+        }
+
+        #yesBtn {
+            background-color: #ff4d6d;
+            color: white;
+        }
+
+        #noBtn {
+            background-color: white;
+            color: #ff4d6d;
+            position: absolute;
+        }
+
+        #message {
+            font-size: 28px;
+            margin-top: 40px;
+            display: none;
+        }
+
+        .heart {
+            position: absolute;
+            color: pink;
+            font-size: 20px;
+            animation: float 4s linear infinite;
+        }
+
+        @keyframes float {
+            from { transform: translateY(0); opacity: 1; }
+            to { transform: translateY(-600px); opacity: 0; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Sofie 💕</h1>
+    <h2>Will you be my prom partner? 💐✨</h2>
+
+    <div class="buttons">
+        <button id="yesBtn" onclick="sayYes()">Yes 💖</button>
+        <button id="noBtn" onmouseover="moveButton()">No 😜</button>
+    </div>
+
+    <div id="message">
+        YAY SOFIEEE!!! 🥹💃🕺  
+        I can't wait to make
